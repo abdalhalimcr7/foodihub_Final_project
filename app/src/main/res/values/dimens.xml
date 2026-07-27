@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing (from Stitch Design System) -->
+    <dimen name="stack_sm">4dp</dimen>
+    <dimen name="stack_md">8dp</dimen>
+    <dimen name="stack_lg">16dp</dimen>
+    <dimen name="stack_xl">24dp</dimen>
+    <dimen name="margin_page">16dp</dimen>
+    <dimen name="gutter_grid">12dp</dimen>
+    <dimen name="component_height_base">48dp</dimen>
+
+    <!-- Border Radius -->
+    <dimen name="radius_sm">4dp</dimen>
+    <dimen name="radius_md">8dp</dimen>
+    <dimen name="radius_lg">12dp</dimen>
+    <dimen name="radius_xl">16dp</dimen>
+    <dimen name="radius_full">9999dp</dimen>
+
+    <!-- Typography sizes (from Stitch) -->
+    <dimen name="text_display">32sp</dimen>
+    <dimen name="text_headline_lg">24sp</dimen>
+    <dimen name="text_headline_md">20sp</dimen>
+    <dimen name="text_headline_sm">22sp</dimen>
+    <dimen name="text_body_lg">16sp</dimen>
+    <dimen name="text_body_md">14sp</dimen>
+    <dimen name="text_label_lg">14sp</dimen>
+    <dimen name="text_label_sm">11sp</dimen>
+
+    <!-- Aliases for backwards compatibility with layout/theme references -->
+    <dimen name="label_lg">@dimen/text_label_lg</dimen>
+    <dimen name="label_sm">@dimen/text_label_sm</dimen>
+    <dimen name="body_md">@dimen/text_body_md</dimen>
+    <dimen name="headline_md">@dimen/text_headline_md</dimen>
+    <dimen name="headline_lg">@dimen/text_headline_lg</dimen>
+    <dimen name="headline_sm">@dimen/text_headline_sm</dimen>
+</resources>

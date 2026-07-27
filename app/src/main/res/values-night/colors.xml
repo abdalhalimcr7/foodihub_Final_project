@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Color Scheme - Dark Mode - NO GRAY -->
+
+    <!-- Primary Colors (Green/Teal) -->
+    <color name="primary">#94D3C1</color>
+    <color name="on_primary">#00201A</color>
+    <color name="primary_container">#065043</color>
+    <color name="on_primary_container">#AFEFDD</color>
+    <color name="primary_fixed">#AFEFDD</color>
+    <color name="on_primary_fixed">#00201A</color>
+    <color name="primary_fixed_dim">#94D3C1</color>
+    <color name="on_primary_fixed_variant">#065043</color>
+
+    <!-- Secondary Colors (Orange/Red) -->
+    <color name="secondary">#FFB59F</color>
+    <color name="on_secondary">#3A0A00</color>
+    <color name="secondary_container">#852300</color>
+    <color name="on_secondary_container">#FFDBD0</color>
+    <color name="secondary_fixed">#FFDBD0</color>
+    <color name="on_secondary_fixed">#3A0A00</color>
+    <color name="secondary_fixed_dim">#FFB59F</color>
+    <color name="on_secondary_fixed_variant">#852300</color>
+
+    <!-- Tertiary Colors (Amber/Yellow) -->
+    <color name="tertiary">#FFBA38</color>
+    <color name="on_tertiary">#281900</color>
+    <color name="tertiary_container">#604100</color>
+    <color name="on_tertiary_container">#FFDEAC</color>
+    <color name="tertiary_fixed">#FFDEAC</color>
+    <color name="on_tertiary_fixed">#281900</color>
+    <color name="tertiary_fixed_dim">#FFBA38</color>
+    <color name="on_tertiary_fixed_variant">#604100</color>
+
+    <!-- Error Colors -->
+    <color name="error">#FFB4AB</color>
+    <color name="on_error">#690005</color>
+    <color name="error_container">#93000A</color>
+    <color name="on_error_container">#FFDAD6</color>
+
+    <!-- Surface Colors - REPLACED GRAYS WITH PRIMARY TINTS -->
+    <color name="surface">#00201A</color>
+    <color name="on_surface">#AFEFDD</color>
+    <color name="surface_variant">#065043</color>
+    <color name="on_surface_variant">#AFEFDD</color>
+    <color name="surface_container_low">#00342B</color>
+    <color name="surface_container_lowest">#001B17</color>
+    <color name="surface_container">#00342B</color>
+    <color name="surface_container_high">#004D40</color>
+    <color name="surface_container_highest">#065043</color>
+
+    <!-- Background - NO GRAY -->
+    <color name="background">#001B17</color>
+    <color name="on_background">#AFEFDD</color>
+
+    <!-- Outline - REPLACED GRAYS WITH PRIMARY -->
+    <color name="outline">#7EBDAC</color>
+    <color name="outline_variant">#065043</color>
+
+    <!-- Text Colors - REPLACED GRAYS WITH PRIMARY TINTS -->
+    <color name="text_primary">#AFEFDD</color>
+    <color name="text_secondary">#7EBDAC</color>
+
+    <!-- Semantic Colors -->
+    <color name="success">#81C784</color>
+    <color name="warning">#FFB74D</color>
+
+    <!-- Inverse -->
+    <color name="inverse_surface">#AFEFDD</color>
+    <color name="inverse_on_surface">#00201A</color>
+    <color name="inverse_primary">#004D40</color>
+
+    <!-- App-specific -->
+    <color name="primary_light">#7EBDAC</color>
+    <color name="primary_dark">#00201A</color>
+    <color name="accent">#FFB59F</color>
+
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_color">@color/primary</color>
+</resources>
